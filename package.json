@@ -1,0 +1,16 @@
+{
+  "name": "audiobook-organizer",
+  "version": "1.0.0",
+  "description": "Organize and rename audiobook files in order",
+  "type": "module",
+  "scripts": {
+    "organize": "tsx organize-audiobook.ts",
+    "organize:dry-run": "tsx organize-audiobook.ts",
+    "organize:execute": "tsx organize-audiobook.ts --execute"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
